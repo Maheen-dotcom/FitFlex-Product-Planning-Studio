@@ -1,6 +1,6 @@
 # FitFlex – Product Planning Studio
 
-## 1. Project Overview
+## 1. Project Overviewg
 
 FitFlex is a web-based Product Planning Studio developed for the Innovation & Entrepreneurship assignment.
 
